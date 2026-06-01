@@ -1,0 +1,7 @@
+python-docx
+Pillow
+PyMuPDF
+imagehash
+tqdm
+PyQt5
+pytest

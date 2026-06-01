@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+.pytest_cache/
+.hypothesis/
+.cache/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Project specific
+*.spec
+*.zip
+*_bootstrap.py
+version_*.rc
+
+# Tool data
+.atomcode/
